@@ -70,6 +70,11 @@ const commonQuestions = [
         hint: "토핑과 포만감을 중시",
         scores: { lineup: { kal: 2, bibim: 1 }, tags: { protein: 2, savory: 1 } },
       },
+      {
+        label: "가장 무난한 조합이 좋아요",
+        hint: "특정 기준보다 전체 밸런스",
+        scores: { lineup: { bibim: 1, jjol: 1 }, tags: { light: 1 } },
+      },
     ],
   },
   {
@@ -123,6 +128,11 @@ const commonQuestions = [
         label: "시원하고 산뜻한 계절 음식",
         hint: "깔끔한 후반감 선호",
         scores: { lineup: { mak: 3 }, tags: { fresh: 2, sour: 1, light: 1 } },
+      },
+      {
+        label: "상황에 따라 달라요",
+        hint: "그때그때 끌리는 쪽이 다름",
+        scores: { lineup: { bibim: 1, jjol: 1, mak: 1 }, tags: { light: 1, savory: 1 } },
       },
     ],
   },
@@ -178,6 +188,11 @@ const commonQuestions = [
         hint: "가볍고 깔끔하게",
         scores: { lineup: { mak: 2 }, tags: { fresh: 2, light: 1, crunchy: 1 } },
       },
+      {
+        label: "추천에 맡길게요",
+        hint: "특정 방향보다 균형이 중요",
+        scores: { lineup: { bibim: 1, jjol: 1, kal: 1 }, tags: { light: 1, savory: 1 } },
+      },
     ],
   },
   {
@@ -204,6 +219,11 @@ const commonQuestions = [
         label: "특별식 느낌이면 좋다",
         hint: "평범하지 않은 한 끼",
         scores: { lineup: { kal: 2, mak: 1 }, tags: { premium: 2, bold: 1 } },
+      },
+      {
+        label: "딱히 강한 선호는 없어요",
+        hint: "부담 없는 밸런스형이면 충분",
+        scores: { lineup: { bibim: 1, jjol: 1 }, tags: { light: 1 } },
       },
     ],
   },
@@ -262,6 +282,11 @@ const toppingQuestions = {
           label: "닭가슴살처럼 깔끔한 단백질",
           hint: "가벼운 단백질 보강",
           scores: { tags: { protein: 2, light: 1, fresh: 1 }, toppings: { chicken_breast: 3, cucumber: 1 } },
+        },
+        {
+          label: "아직 잘 모르겠어요",
+          hint: "고기보다 기본 조합에 가까운 방향",
+          scores: { tags: { light: 1 }, toppings: { boiled_egg: 1, cucumber: 1, kim_powder: 1 } },
         },
       ],
     },
@@ -457,6 +482,11 @@ const toppingQuestions = {
           hint: "채소로 균형",
           scores: { tags: { light: 1 }, toppings: { boiled_egg: 1, cucumber: 1 } },
         },
+        {
+          label: "추천에 맡길게요",
+          hint: "쫄깃함은 살리고 조합은 무난하게",
+          scores: { tags: { texture: 1 }, toppings: { fish_cake: 1, boiled_egg: 1, cucumber: 1 } },
+        },
       ],
     },
     {
@@ -651,6 +681,11 @@ const toppingQuestions = {
           hint: "풍미 중심 구성",
           scores: { tags: { nutty: 1 }, toppings: { half_egg: 2, egg_yolk: 2, garlic_chips: 1 } },
         },
+        {
+          label: "상황에 따라 달라요",
+          hint: "너무 무겁지 않은 쪽이면 좋음",
+          scores: { tags: { savory: 1, light: 1 }, toppings: { beef_brisket: 1, pear: 1, half_egg: 1 } },
+        },
       ],
     },
     {
@@ -817,6 +852,11 @@ const toppingQuestions = {
           label: "단백질보다 채소가 더 중요하다",
           hint: "산뜻함을 우선",
           scores: { tags: { light: 1, fresh: 1 }, toppings: { boiled_egg: 1, cucumber: 1 } },
+        },
+        {
+          label: "딱히 강한 선호는 없어요",
+          hint: "시원한 밸런스만 있으면 충분",
+          scores: { tags: { light: 1 }, toppings: { cucumber: 1, pear: 1, sesame: 1 } },
         },
       ],
     },

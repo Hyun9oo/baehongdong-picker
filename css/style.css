@@ -272,6 +272,13 @@ button {
   gap: 14px;
 }
 
+.question-helper {
+  margin: 18px 4px 0;
+  color: rgba(117, 86, 70, 0.78);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
 .option-button {
   padding: 18px 18px;
   text-align: left;
@@ -473,5 +480,9 @@ button {
 
   .result-section {
     padding-top: 18px;
+  }
+
+  .question-helper {
+    font-size: 0.86rem;
   }
 }
